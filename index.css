@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Anton&family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Anton", sans-serif;
+  --font-heading: "Space Grotesk", sans-serif;
+  
+  --color-beige: #E4E3E0;
+  --color-ink: #141414;
+  --color-gold: #E5C100;
+  --color-accent: #F2FF00; /* Vibrant yellow-gold from inspiration */
+}
+
+@layer base {
+  body {
+    @apply bg-beige text-ink font-sans antialiased;
+  }
+}
+
+@layer utilities {
+  .text-stroke {
+    -webkit-text-stroke: 1px currentColor;
+    color: transparent;
+  }
+  
+  .vertical-rl {
+    writing-mode: vertical-rl;
+  }
+}
